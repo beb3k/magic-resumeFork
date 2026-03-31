@@ -63,12 +63,20 @@ pnpm install
 pnpm dev
 ```
 
-4. Open browser and visit `http://localhost:3000`
+4. Open browser and visit `http://localhost:3001`
+
+You can change the local port later by editing `PORT` in `.env`.
 
 ## 📦 Build and Deploy
 
 ```bash
 pnpm build
+```
+
+To run the built app locally after the build finishes:
+
+```bash
+pnpm start
 ```
 
 
